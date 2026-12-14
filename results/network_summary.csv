@@ -1,0 +1,6 @@
+organism,model,nodes,arcs,zero_cascade,zero_betweenness,max_cascade
+E. coli,iJO1366,1251,9099,959,173,7
+B. subtilis,iYO844,748,6489,581,158,13
+G. metallireducens,iAF987,900,8049,665,127,8
+K. pneumoniae,iYL1228,1137,8084,853,192,11
+S. cerevisiae,iMM904,881,10460,688,109,10
